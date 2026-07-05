@@ -1,0 +1,25 @@
+# Core scientific stack
+numpy
+pandas
+scipy
+
+# Machine learning
+scikit-learn
+xgboost
+statsmodels
+
+# Deep learning (LSTM / neural-network models)
+tensorflow
+torch
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Utilities
+joblib
+tqdm
+psutil
+threadpoolctl
+ipython

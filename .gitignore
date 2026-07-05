@@ -1,25 +1,32 @@
-# Data files
+# --- Data (large raw/processed datasets are not tracked) ---
 Data/
-*.csv
 *.h5
 *.pkl
+*.parquet
 
-# Python
+# Large raw CSV data, but keep the small feature-selection result files in Filtering/
+*.csv
+!Filtering/*.csv
+
+# --- Python ---
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
 
-# Jupyter Notebooks
-.ipynb_checkpoints
+# --- Jupyter ---
+.ipynb_checkpoints/
 
-# Environments
+# --- Environments ---
 .env
 .venv
 env/
 venv/
 ENV/
 
-# OS specific
+# --- OS / editor ---
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/
