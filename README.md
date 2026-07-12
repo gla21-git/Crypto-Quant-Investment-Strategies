@@ -15,7 +15,7 @@ execution delay and transaction costs.
 ---
 
 ## Highlights
-
+- **Generating features.** Majority of engineered features were provided namelessly by the professor who uses them in his own trading practices. Additional technical features were engineered based on liquidity, momentum, etc.
 - **~260 → 47 features.** A hierarchical feature-selection pipeline (Information
   Coefficient, Mutual Information, and **Lasso walk-forward selection**) reduces a
   ~260-feature universe to a compact, high-signal subset.
